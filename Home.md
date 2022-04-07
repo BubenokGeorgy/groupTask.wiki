@@ -15,7 +15,7 @@ Welcome to the groupTask wiki!
 ## Способ выполнения проекта
 > Проект выполняется всей командой одновременно на общих встречах, что хорошо сказывается на командном духе.
 ## [График проведённых работ](https://github.com/BubenokGeorgy/groupTask/wiki/%D0%93%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D1%91%D0%BD%D0%BD%D1%8B%D1%85-%D1%80%D0%B0%D0%B1%D0%BE%D1%82)
-## [Диаграмма структуры репозитория](https://github.com/BubenokGeorgy/groupTask/blob/main/Untitled%20Diagram.drawio)
+## [Диаграмма структуры репозитория](https://app.diagrams.net/#HBubenokGeorgy%2FgroupTask%2Fmain%2FUntitled%20Diagram.drawio)
 ## Диаграмма классов
 ## Docker
 ## Документация
