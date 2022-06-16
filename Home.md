@@ -27,5 +27,4 @@ Welcome to the groupTask wiki!
 ## [Диаграмма структуры репозитория](https://app.diagrams.net/#HBubenokGeorgy%2FgroupTask%2Fmain%2FUntitled%20Diagram.drawio)
 ## [Диаграмма классов](https://app.diagrams.net/#HBubenokGeorgy%2FgroupTask%2Fmain%2FclassesDiagram.drawio)
 ## [UseCase диаграмма](https://app.diagrams.net/#HBubenokGeorgy%2FgroupTask%2Fmain%2FuseCase.drawio)
-## Docker
 ## [Документация](https://bubenokgeorgy.github.io/groupTask/)
