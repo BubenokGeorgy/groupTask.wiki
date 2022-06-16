@@ -7,11 +7,11 @@ Welcome to the groupTask wiki!
 ## Авторизация
 > Для авторизации нужно будет ввести придуманные Вами логин и пароль, поэтому обязательно сохраните их.
 ## Интерфейс
-Экран входа - https://raw.githubusercontent.com/BubenokGeorgy/groupTask/main/1.png
-Экран регистрации - https://raw.githubusercontent.com/BubenokGeorgy/groupTask/main/2.png
-Экран пользователя - https://raw.githubusercontent.com/BubenokGeorgy/groupTask/main/3.png
-Экран задания - https://raw.githubusercontent.com/BubenokGeorgy/groupTask/main/4.png
-Экран статистики - https://raw.githubusercontent.com/BubenokGeorgy/groupTask/main/5.png
+1. Экран входа - https://raw.githubusercontent.com/BubenokGeorgy/groupTask/main/1.png
+2. Экран регистрации - https://raw.githubusercontent.com/BubenokGeorgy/groupTask/main/2.png
+3. Экран пользователя - https://raw.githubusercontent.com/BubenokGeorgy/groupTask/main/3.png
+4. Экран задания - https://raw.githubusercontent.com/BubenokGeorgy/groupTask/main/4.png
+5. Экран статистики - https://raw.githubusercontent.com/BubenokGeorgy/groupTask/main/5.png
 ## Участники команды
 * [Дзеранов Артур](https://github.com/BubenokGeorgy/groupTask/wiki/%D0%94%D0%B7%D0%B5%D1%80%D0%B0%D0%BD%D0%BE%D0%B2-%D0%90%D1%80%D1%82%D1%83%D1%80)
 * [Дрожилкин Вадим](https://github.com/BubenokGeorgy/groupTask/wiki/%D0%94%D1%80%D0%BE%D0%B6%D0%B8%D0%BB%D0%BA%D0%B8%D0%BD-%D0%92%D0%B0%D0%B4%D0%B8%D0%BC)
