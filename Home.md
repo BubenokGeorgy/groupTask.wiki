@@ -27,4 +27,6 @@ Welcome to the groupTask wiki!
 ## [Диаграмма структуры репозитория](https://app.diagrams.net/#HBubenokGeorgy%2FgroupTask%2Fmain%2FUntitled%20Diagram.drawio)
 ## [Диаграмма классов](https://app.diagrams.net/#HBubenokGeorgy%2FgroupTask%2Fmain%2FclassesDiagram.drawio)
 ## [UseCase диаграмма](https://app.diagrams.net/#HBubenokGeorgy%2FgroupTask%2Fmain%2FuseCase.drawio)
-## [Документация](https://bubenokgeorgy.github.io/groupTask/)
+## [Документация](https://bubenokgeorgy.github.io/groupTask/) 
+##[Стратегия тестирования](https://docs.google.com/spreadsheets/d/1W6C3HN6v7A8P9myW0lG89eDNhR1fmURtLoXNC9DjEKA/edit?usp=sharing)
+##[Тех. задание](https://github.com/BubenokGeorgy/groupTask/blob/main/%D0%A2%D0%97.docx?raw=true)
